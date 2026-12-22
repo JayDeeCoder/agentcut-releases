@@ -353,5 +353,17 @@
                 type="application/octet-stream"
                 sparkle:edSignature="bx8IWMu5KwSwy/v7KzEiLVOVQ9TdMOpIc143MR4iDOoi9E3CuXZDugahy5tB+c0PGOQs6ARmaWjM2iXAEqLNBQ=="/>
         </item>
+        <item>
+            <title>Version 0.7.0</title>
+            <pubDate>Tue, 22 Dec 2026 14:08:07 -0800</pubDate>
+            <sparkle:version>89</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/JayDeeCoder/agentcut-releases/releases/download/v0.7.0/AgentCut.dmg"
+                length="36674006"
+                type="application/octet-stream"
+                sparkle:edSignature="/47/YZps+K6qZ3eqpzdzcf02e3MEGzipQin9QxY3Su3wbyPTYpVhnWq4eG0SJNikUEdEZB5gGbiYimF1dtF9CQ=="/>
+        </item>
     </channel>
 </rss>
